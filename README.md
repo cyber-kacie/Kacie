@@ -35,10 +35,11 @@ Building out my home lab to get more hands-on experience with:
 ## things i do when i'm not coding
 
 ```text
-drink coffee☕️
-bake new desserts🍪
-play fetch with my dog🐶
-make Markdown notes for my project ideas💡
+drink coffee ☕️
+paint 🎨
+bake new desserts 🍪
+play fetch with my dog 🐶
+make Markdown notes for my project ideas 💡
 ```
 
 ---
@@ -53,6 +54,6 @@ If you're also learning something new or have an _internship opportunity_, **let
 
 <div align="center">
 
-### Thanks you! 
+### Thank you! 
 
 </div>
