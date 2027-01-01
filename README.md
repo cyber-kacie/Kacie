@@ -12,7 +12,7 @@
 
 ---
 
-## about me
+### about me
 
 ```text
 cybersecurity graduate student @ KSU
@@ -22,9 +22,9 @@ cybersecurity graduate student @ KSU
 
 ---
 
-#### currently building...
+### currently building...
 
-### home lab
+# home lab
 
 Building out my home lab to get more hands-on experience with:
 
@@ -32,7 +32,7 @@ Building out my home lab to get more hands-on experience with:
 
 ---
 
-## things i do when I'm not on my computer
+### things i do when I'm not on my computer
 
 ```text
 drink coffee ☕️
@@ -43,7 +43,7 @@ play fetch with my dog 🐶
 
 ---
 
-## what i'm looking for
+### what i'm looking for
 
 I'm currently looking to **learn, build, collaborate, and connect** with other people interested in technology and cybersecurity.
 
