@@ -50,7 +50,7 @@ play fetch with my dog 🐶
 
 I'm currently looking to **learn, build, collaborate, and connect** with other people interested in technology and cybersecurity.
 
-If you're also learning something new or have an _internship opportunity_, **let's connect!** ♡
+If you're also learning something new or have an **internship opportunity**, let's connect! ♡
 
 ---
 
