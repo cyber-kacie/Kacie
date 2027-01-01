@@ -19,29 +19,25 @@ cybersecurity graduate student @ KSU
 ```
 
 <img width="20%" height="20%" alt="43B36D2A-22DC-492C-AF2D-995A45E60484_1_105_c" src="https://github.com/user-attachments/assets/68a135ab-2935-46e2-b4e0-c6dd23ba1237" />
-
-I am currently working on my career in cybersecurity.
-
 ---
 
-## currently building...
+#### currently building...
 
 ### home lab
 
 Building out my home lab to get more hands-on experience with:
 
-`Linux` • `Networking` • `Virtualization` • `Cybersecurity` • `Security Tools`
+`Linux` • `Networking` • `Virtualization` • `Cybersecurity` • `Security Tools` • `Markdown`
 
 ---
 
-## things i do when i'm not coding
+## things i do when I'm not on my computer
 
 ```text
 drink coffee ☕️
 paint 🎨
 bake new desserts 🍪
 play fetch with my dog 🐶
-make Markdown notes for my project ideas 💡
 ```
 
 ---
