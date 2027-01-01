@@ -18,6 +18,8 @@
 cybersecurity graduate student @ KSU
 ```
 
+<img width="768" height="1024" alt="43B36D2A-22DC-492C-AF2D-995A45E60484_1_105_c" src="https://github.com/user-attachments/assets/68a135ab-2935-46e2-b4e0-c6dd23ba1237" />
+
 I am currently working on my career in cybersecurity.
 
 ---
