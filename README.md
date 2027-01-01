@@ -24,7 +24,9 @@ cybersecurity graduate student @ KSU
 
 ### currently building...
 
-# home lab
+```text
+homelab
+```
 
 Building out my home lab to get more hands-on experience with:
 
@@ -45,9 +47,11 @@ play fetch with my dog 🐶
 
 ### what i'm looking for
 
+```text
 I'm currently looking to **learn, build, collaborate, and connect** with other people interested in technology and cybersecurity.
 
 If you're also learning something new or have an _internship opportunity_, **let's connect!** ♡
+```
 
 ---
 
